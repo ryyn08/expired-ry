@@ -1,12 +1,12 @@
 {
-  "sha": "d8c5a0c227b2659c8713bdebd3387f1f8d7262ad",
+  "sha": "19f9d8dbea56665853531beff0235ff8b9f34c7f",
   "servers": {
     "1": {
       "id": 1,
       "name": "Canada",
       "ip": "98.142.250.14",
-      "status": "disconnect",
-      "ms": "154ms",
+      "status": "connect",
+      "ms": "26ms",
       "icon": "fa-globe-americas",
       "killed": false,
       "cpu": "38%",
@@ -16,63 +16,63 @@
       "id": 2,
       "name": "Singapore",
       "ip": "98.142.250.14",
-      "status": "disconnect",
-      "ms": "153ms",
+      "status": "connect",
+      "ms": "42ms",
       "icon": "fa-globe-asia",
       "killed": false,
-      "cpu": "20%",
-      "ram": "30%"
+      "cpu": "32%",
+      "ram": "35%"
     },
     "3": {
       "id": 3,
       "name": "USA",
       "ip": "98.142.250.14",
       "status": "connect",
-      "ms": "105ms",
+      "ms": "132ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "5%",
-      "ram": "46%"
+      "cpu": "15%",
+      "ram": "36%"
     },
     "4": {
       "id": 4,
       "name": "India",
       "ip": "172.67.162.58",
       "status": "connect",
-      "ms": "89ms",
+      "ms": "99ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "15%",
-      "ram": "57%"
+      "cpu": "48%",
+      "ram": "38%"
     },
     "5": {
       "id": 5,
       "name": "Hong Kong",
       "ip": "104.21.82.187",
       "status": "connect",
-      "ms": "117ms",
+      "ms": "129ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "23%",
-      "ram": "59%"
+      "ram": "30%"
     },
     "6": {
       "id": 6,
       "name": "Poland",
       "ip": "188.114.96.11",
       "status": "connect",
-      "ms": "123ms",
+      "ms": "119ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "47%",
-      "ram": "54%"
+      "cpu": "9%",
+      "ram": "62%"
     },
     "7": {
       "id": 7,
       "name": "Switzerland",
       "ip": "188.114.96.12",
-      "status": "disconnect",
-      "ms": "170ms",
+      "status": "connect",
+      "ms": "71ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "16%",
@@ -83,18 +83,18 @@
       "name": "Turkey",
       "ip": "188.114.97.7",
       "status": "connect",
-      "ms": "95ms",
+      "ms": "75ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "42%",
-      "ram": "50%"
+      "cpu": "6%",
+      "ram": "52%"
     },
     "9": {
       "id": 9,
       "name": "Austria",
       "ip": "188.114.96.11",
-      "status": "disconnect",
-      "ms": "203ms",
+      "status": "connect",
+      "ms": "24ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "19%",
@@ -105,11 +105,11 @@
       "name": "Brazil",
       "ip": "172.67.162.58",
       "status": "connect",
-      "ms": "44ms",
+      "ms": "50ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "43%",
-      "ram": "54%"
+      "cpu": "20%",
+      "ram": "33%"
     }
   }
 }
