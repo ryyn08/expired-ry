@@ -1,5 +1,5 @@
 {
-  "sha": "c9be5500811956d8511158c7504719465667cd72",
+  "sha": "8473bbb00d88774ccd47d7ec1f5a006945cb8a31",
   "servers": {
     "1": {
       "id": 1,
@@ -17,18 +17,18 @@
       "name": "Singapore",
       "ip": "98.142.250.14",
       "status": "connect",
-      "ms": "58ms",
+      "ms": "60ms",
       "icon": "fa-globe-asia",
       "killed": false,
-      "cpu": "31%",
-      "ram": "52%"
+      "cpu": "16%",
+      "ram": "48%"
     },
     "3": {
       "id": 3,
       "name": "USA",
       "ip": "98.142.250.14",
-      "status": "connect",
-      "ms": "70ms",
+      "status": "disconnect",
+      "ms": "206ms",
       "icon": "fa-globe-americas",
       "killed": false,
       "cpu": "9%",
@@ -39,11 +39,11 @@
       "name": "India",
       "ip": "172.67.162.58",
       "status": "connect",
-      "ms": "73ms",
+      "ms": "63ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "25%",
-      "ram": "39%"
+      "cpu": "43%",
+      "ram": "63%"
     },
     "5": {
       "id": 5,
@@ -53,37 +53,37 @@
       "ms": "94ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "14%",
-      "ram": "33%"
+      "cpu": "17%",
+      "ram": "46%"
     },
     "6": {
       "id": 6,
       "name": "Poland",
       "ip": "188.114.96.11",
       "status": "connect",
-      "ms": "26ms",
+      "ms": "21ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "37%",
-      "ram": "44%"
+      "cpu": "39%",
+      "ram": "57%"
     },
     "7": {
       "id": 7,
       "name": "Switzerland",
       "ip": "188.114.96.12",
       "status": "connect",
-      "ms": "86ms",
+      "ms": "73ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "14%",
-      "ram": "42%"
+      "cpu": "44%",
+      "ram": "62%"
     },
     "8": {
       "id": 8,
       "name": "Turkey",
       "ip": "188.114.97.7",
-      "status": "connect",
-      "ms": "127ms",
+      "status": "disconnect",
+      "ms": "190ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "41%",
@@ -93,8 +93,8 @@
       "id": 9,
       "name": "Austria",
       "ip": "188.114.96.11",
-      "status": "disconnect",
-      "ms": "153ms",
+      "status": "connect",
+      "ms": "37ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "20%",
