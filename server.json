@@ -1,5 +1,5 @@
 {
-  "sha": "c4e3ae7fd5a7675d24ca4fb16cd9b227fd66b705",
+  "sha": "6b636ae127844cda837684553b3f70ba35963a74",
   "servers": {
     "1": {
       "id": 1,
@@ -28,18 +28,18 @@
       "name": "USA",
       "ip": "98.142.250.14",
       "status": "connect",
-      "ms": "77ms",
+      "ms": "65ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "12%",
-      "ram": "33%"
+      "cpu": "41%",
+      "ram": "35%"
     },
     "4": {
       "id": 4,
       "name": "India",
       "ip": "172.67.162.58",
-      "status": "connect",
-      "ms": "76ms",
+      "status": "disconnect",
+      "ms": "192ms",
       "icon": "fa-globe-americas",
       "killed": false,
       "cpu": "35%",
@@ -50,33 +50,33 @@
       "name": "Hong Kong",
       "ip": "104.21.82.187",
       "status": "connect",
-      "ms": "10ms",
+      "ms": "27ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "11%",
-      "ram": "53%"
+      "cpu": "34%",
+      "ram": "35%"
     },
     "6": {
       "id": 6,
       "name": "Poland",
       "ip": "188.114.96.11",
       "status": "connect",
-      "ms": "15ms",
+      "ms": "10ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "21%",
-      "ram": "34%"
+      "cpu": "17%",
+      "ram": "51%"
     },
     "7": {
       "id": 7,
       "name": "Switzerland",
       "ip": "188.114.96.12",
       "status": "connect",
-      "ms": "29ms",
+      "ms": "38ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "40%",
-      "ram": "34%"
+      "cpu": "21%",
+      "ram": "41%"
     },
     "8": {
       "id": 8,
@@ -94,22 +94,22 @@
       "name": "Austria",
       "ip": "188.114.96.11",
       "status": "connect",
-      "ms": "31ms",
+      "ms": "30ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "43%",
-      "ram": "45%"
+      "cpu": "32%",
+      "ram": "44%"
     },
     "10": {
       "id": 10,
       "name": "Brazil",
       "ip": "172.67.162.58",
       "status": "connect",
-      "ms": "57ms",
+      "ms": "73ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "16%",
-      "ram": "45%"
+      "cpu": "44%",
+      "ram": "54%"
     }
   }
 }
