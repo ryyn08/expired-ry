@@ -1,23 +1,23 @@
 {
-  "sha": "41b5ac7a75ca7b2ddd5af21214a2aa77006ba5e6",
+  "sha": "ae63ccfde4b37cb570d512fdc7141e8fdfeadb5a",
   "servers": {
     "1": {
       "id": 1,
       "name": "Canada",
       "ip": "98.142.250.14",
       "status": "connect",
-      "ms": "98ms",
+      "ms": "89ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "44%",
-      "ram": "44%"
+      "cpu": "28%",
+      "ram": "46%"
     },
     "2": {
       "id": 2,
       "name": "Singapore",
       "ip": "98.142.250.14",
-      "status": "connect",
-      "ms": "64ms",
+      "status": "disconnect",
+      "ms": "182ms",
       "icon": "fa-globe-asia",
       "killed": false,
       "cpu": "38%",
@@ -31,26 +31,26 @@
       "ms": "38ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "31%",
-      "ram": "53%"
+      "cpu": "25%",
+      "ram": "33%"
     },
     "4": {
       "id": 4,
       "name": "India",
       "ip": "172.67.162.58",
       "status": "connect",
-      "ms": "29ms",
+      "ms": "49ms",
       "icon": "fa-globe-americas",
       "killed": false,
-      "cpu": "22%",
-      "ram": "51%"
+      "cpu": "13%",
+      "ram": "39%"
     },
     "5": {
       "id": 5,
       "name": "Hong Kong",
       "ip": "104.21.82.187",
-      "status": "connect",
-      "ms": "81ms",
+      "status": "disconnect",
+      "ms": "187ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "30%",
@@ -75,26 +75,26 @@
       "ms": "10ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "43%",
-      "ram": "59%"
+      "cpu": "8%",
+      "ram": "34%"
     },
     "8": {
       "id": 8,
       "name": "Turkey",
       "ip": "188.114.97.7",
       "status": "connect",
-      "ms": "62ms",
+      "ms": "67ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "27%",
-      "ram": "53%"
+      "cpu": "49%",
+      "ram": "41%"
     },
     "9": {
       "id": 9,
       "name": "Austria",
       "ip": "188.114.96.11",
-      "status": "disconnect",
-      "ms": "159ms",
+      "status": "connect",
+      "ms": "15ms",
       "icon": "fa-globe",
       "killed": false,
       "cpu": "13%",
@@ -105,11 +105,11 @@
       "name": "Brazil",
       "ip": "172.67.162.58",
       "status": "connect",
-      "ms": "138ms",
+      "ms": "133ms",
       "icon": "fa-globe",
       "killed": false,
-      "cpu": "47%",
-      "ram": "41%"
+      "cpu": "22%",
+      "ram": "56%"
     }
   }
 }
